@@ -1,0 +1,1 @@
+Only Game Rules typography changed. Rules heading increased to 13px and rule items to 11px on standard desktop; 12px/10.5px on short desktop screens. JavaScript is byte-identical to the prior CenteredRightRibbon version. Movement and sound logic are therefore unchanged.
